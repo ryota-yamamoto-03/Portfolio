@@ -1514,16 +1514,6 @@ body:has(button:hover) .cursor-follower { width: 52px; height: 52px; border-colo
 }
 
 /* ==========================================
-   NOW（ステートメント）
-   ========================================== */
-.statement {
-  padding: 140px 0;
-  background: var(--surface);
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-}
-
-/* ==========================================
    ONE LINE（締めのステートメント）
    ========================================== */
 .oneline {
@@ -1647,8 +1637,7 @@ body:has(button:hover) .cursor-follower { width: 52px; height: 52px; border-colo
   /* Lead */
   .lead p { font-size: 16px; }
 
-  /* Now / One Line */
-  .statement { padding: 80px 0; }
+  /* One Line */
   .oneline { padding: 88px 0 100px; }
   .oneline-title { letter-spacing: -1.5px; }
 
