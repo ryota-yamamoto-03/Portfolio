@@ -384,7 +384,8 @@ body:has(button:hover) .cursor-follower { width: 52px; height: 52px; border-colo
 }
 
 .hero-title {
-  font-size: clamp(56px, 9vw, 120px);
+  /* 2行のコピーが各1行に収まる上限。実測: 1440/1280px=86px, 768px=67px, 390px=33px */
+  font-size: clamp(26px, 8.2vw, 84px);
   font-weight: 900;
   line-height: 1;
   letter-spacing: -4px;
